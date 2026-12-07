@@ -11,3 +11,12 @@ int	ft_str_is_numeric(char *str)
 	}
 	return (1);
 }
+
+// #include <stdio.h>
+// int main()
+// {
+// 	printf("%d\n", ft_str_is_numeric("ousama"));
+// 	printf("%d\n", ft_str_is_numeric("123"));
+// 	printf("%d\n",ft_str_is_numeric("123!"));
+// 	return(0);
+// }

@@ -11,3 +11,11 @@ int	ft_str_is_lowercase(char *str)
 	}
 	return (1);
 }
+
+
+// #include <stdio.h>
+// int main()
+// {
+// 	printf("%d\n", ft_str_is_lowercase("hjgngd"));
+// 	return (0);
+// }
